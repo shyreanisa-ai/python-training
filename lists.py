@@ -29,3 +29,17 @@ print(numbers)
 numbers.pop(3)
 numbers.remove(40)
 print(numbers)
+
+
+my_list=["alex","mike",[10,20,['apple','mango',['jane','mary'],30]],True,False]
+print(my_list)
+print(my_list[2][0])#10 
+print(my_list[2][2][0])#apple
+
+#mary
+print(my_list[2][2][2][1])
+
+x=[1,2,3,4]
+y=['a','b','c']
+x.extend(y)
+print(x)
